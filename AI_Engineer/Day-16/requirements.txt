@@ -1,0 +1,44 @@
+google_genai
+python_dotenv
+
+AUTOMOBILE KNOWLEDGE BASE
+
+1. Petrol Engine
+
+A petrol engine is an internal combustion engine that uses petrol as fuel. It generally works using spark ignition. A spark plug produces a spark to ignite the air-fuel mixture inside the combustion chamber. Petrol engines are commonly used in cars, motorcycles and small vehicles. They generally offer smooth operation and good acceleration.
+
+2. Diesel Engine
+
+A diesel engine is an internal combustion engine that uses diesel fuel. It works using compression ignition. Air is compressed inside the cylinder, increasing its temperature. Diesel fuel is injected into the hot compressed air and ignites. Diesel engines are commonly used in trucks, buses and heavy vehicles. They generally provide higher torque and fuel efficiency.
+
+3. Electric Vehicle
+
+An electric vehicle (EV) uses an electric motor instead of a traditional petrol or diesel engine. It gets energy from a rechargeable battery. Electric vehicles do not produce tailpipe emissions. Battery capacity is commonly measured in kilowatt-hours (kWh). Charging time depends on battery size, charger power and vehicle technology.
+
+4. Hybrid Vehicle
+
+A hybrid vehicle combines an internal combustion engine with an electric motor. It can use petrol or diesel together with electrical energy. Hybrid vehicles can improve fuel efficiency by using the electric motor in certain driving conditions. Some hybrid vehicles recharge their batteries through regenerative braking.
+
+5. Transmission System
+
+A vehicle transmission transfers power from the engine or motor to the wheels. Manual transmissions require the driver to change gears. Automatic transmissions change gears automatically. The transmission helps control vehicle speed and torque.
+
+6. Vehicle Safety
+
+Vehicle safety systems help protect drivers and passengers. Airbags reduce the risk of injury during collisions. Anti-lock Braking System (ABS) helps prevent wheels from locking during hard braking. Electronic Stability Control (ESC) helps maintain vehicle stability.
+
+7. Vehicle Maintenance
+
+Regular vehicle maintenance improves performance and reliability. Engine oil should be checked and replaced according to manufacturer recommendations. Tyres should maintain the recommended air pressure. Brake systems, coolant and battery condition should also be inspected regularly.
+
+8. Cooling System
+
+The cooling system controls engine temperature. It commonly consists of a radiator, coolant, water pump, thermostat and cooling fan. Coolant absorbs heat from the engine and transfers it to the radiator. The radiator releases heat into the surrounding air.
+
+9. Battery
+
+A conventional vehicle battery supplies electrical power to start the engine and operate electrical systems. Electric vehicle batteries store energy to power the electric motor. Battery health and capacity affect vehicle performance and driving range.
+
+10. Fuel Efficiency
+
+Fuel efficiency measures how effectively a vehicle uses fuel. In many countries, petrol and diesel vehicle efficiency is expressed in kilometres per litre (km/l). Driving habits, vehicle weight, engine condition, tyre pressure and traffic conditions can affect fuel efficiency.
