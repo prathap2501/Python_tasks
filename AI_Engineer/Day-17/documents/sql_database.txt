@@ -1,0 +1,10 @@
+SQL stands for Structured Query Language.
+SQL is used to manage relational databases.
+MySQL is a popular relational database management system.
+SELECT retrieves records from a database table.
+INSERT adds new records into a table.
+UPDATE modifies existing records.
+DELETE removes records from a table.
+WHERE filters records based on conditions.
+JOIN combines records from multiple tables.
+Primary keys uniquely identify records in a database.

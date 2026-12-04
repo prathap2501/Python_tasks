@@ -1,0 +1,10 @@
+Artificial Intelligence enables machines to perform tasks that normally require human intelligence.
+AI systems can learn from data and identify patterns.
+Natural Language Processing helps computers understand human language.
+Large Language Models generate text based on learned patterns.
+Generative AI can create text, images and other content.
+Chatbots use AI to answer user questions.
+Prompt engineering improves the instructions given to AI models.
+AI applications include healthcare, finance and education.
+AI agents can perform tasks using tools and reasoning.
+Responsible AI focuses on fairness, safety and reliability.

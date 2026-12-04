@@ -1,0 +1,10 @@
+HTML defines the structure of a web page.
+CSS controls the appearance and layout of web pages.
+JavaScript adds interactivity to web applications.
+Frontend development focuses on the user interface.
+Backend development handles application logic and server operations.
+Flask is a lightweight Python web framework.
+Responsive design makes websites adapt to different screen sizes.
+HTTP is a protocol used for communication between clients and servers.
+Web forms collect information from users.
+Full stack development combines frontend and backend development.

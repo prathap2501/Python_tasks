@@ -1,0 +1,10 @@
+Machine Learning is a branch of Artificial Intelligence.
+Machine Learning systems learn patterns from data.
+Supervised learning uses labelled training data.
+Unsupervised learning discovers patterns in unlabelled data.
+Reinforcement learning learns through rewards and penalties.
+Classification predicts categories or classes.
+Regression predicts continuous numerical values.
+Clustering groups similar data points together.
+Model training adjusts parameters to reduce prediction errors.
+Model evaluation measures performance on unseen data.
