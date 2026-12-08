@@ -1,0 +1,33 @@
+ELECTRIC VEHICLES – BASIC KNOWLEDGE
+
+An electric vehicle (EV) uses one or more electric motors for propulsion. A battery-electric vehicle (BEV) stores electrical energy in a rechargeable battery and uses that energy to power its motor. Some other vehicle types combine an electric motor with an internal combustion engine.
+
+MAIN COMPONENTS OF A BATTERY ELECTRIC VEHICLE
+Important components include the traction battery pack, electric traction motor, power electronics controller, inverter, onboard charger, charging port, and thermal management system. The battery stores energy. The motor converts electrical energy into mechanical motion. The controller manages power delivery.
+
+HOW AN ELECTRIC MOTOR WORKS
+An electric motor converts electrical energy into mechanical energy. The battery supplies direct-current (DC) electricity. Power electronics control the electricity supplied to the motor. In many EV designs, an inverter converts DC electricity into alternating-current (AC) electricity for the traction motor.
+
+EV BATTERIES
+Lithium-ion batteries are widely used in electric vehicles because of their energy density and rechargeable characteristics. Battery capacity is commonly expressed in kilowatt-hours (kWh). Actual driving range depends on factors such as battery capacity, vehicle efficiency, speed, temperature, terrain, driving style, and use of heating or air conditioning.
+
+CHARGING METHODS
+Electric vehicles can be charged using different types of charging equipment. AC charging commonly uses an onboard charger to convert AC electricity into DC electricity for the battery. DC fast charging supplies DC power to the vehicle's battery system through compatible charging equipment. Charging time depends on the vehicle, charger power, battery condition, temperature, and charging level.
+
+REGENERATIVE BRAKING
+Regenerative braking allows an electric motor to operate as a generator when the vehicle slows down. Some of the vehicle's kinetic energy is converted into electrical energy and returned to the battery. This can improve overall energy efficiency, although the amount recovered varies with driving conditions.
+
+ADVANTAGES OF ELECTRIC VEHICLES
+Electric vehicles have no tailpipe emissions while driving in battery-electric mode. Electric motors can provide quick torque response and are generally mechanically simpler than internal combustion engines. Running costs may be lower in some situations, depending on electricity prices, vehicle costs, maintenance, and usage.
+
+LIMITATIONS AND CHALLENGES
+Potential challenges include purchase price, charging access, charging time, battery cost, battery ageing, and reduced driving range in some cold or demanding conditions. The impact of an EV also depends partly on how the electricity used for charging is generated and on battery manufacturing.
+
+HYBRID ELECTRIC VEHICLES
+A hybrid electric vehicle (HEV) combines an internal combustion engine with an electric motor and battery. A conventional HEV generally charges its battery through the engine and regenerative braking rather than plugging into an external charger. A plug-in hybrid electric vehicle (PHEV) can also be charged from an external electricity source.
+
+EV MAINTENANCE AND SAFETY
+EVs do not require engine oil changes for an internal combustion engine, but they still need routine checks. These may include tyres, brakes, suspension, cabin air filters, coolant systems where applicable, and software updates. High-voltage components should only be serviced by appropriately trained personnel using manufacturer procedures.
+
+EV RANGE
+Driving range is the distance a vehicle can travel using its available energy. Range estimates are not guarantees. High speed, rapid acceleration, heavy loads, steep roads, low temperatures, and extensive climate-control use can reduce range.
