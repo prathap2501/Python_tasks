@@ -1,0 +1,16 @@
+DAY 24 - DO THESE ONE AT A TIME
+
+1. Install Ollama from https://ollama.com/download/windows
+2. Close PowerShell and open it again.
+3. Run: ollama --version
+4. Run: ollama pull qwen2.5:1.5b
+5. Run: ollama run qwen2.5:1.5b
+6. Ask: Explain artificial intelligence in simple words.
+7. Type /bye to exit.
+8. Open this project folder in VS Code.
+9. In the VS Code terminal run: py -m pip install -r requirements.txt
+10. Run: python test_ollama.py
+11. After that works, configure .env using .env.example.
+12. Run: python compare_models.py
+
+If step 3 does not work, stop there and ask for help. Do not continue to step 4 yet.
