@@ -1,0 +1,23 @@
+
+[
+  {"id":1,"question":"What is Python?","expected_answer":"Python is a high-level interpreted programming language."},
+  {"id":2,"question":"What is Artificial Intelligence?","expected_answer":"AI enables machines to perform tasks requiring human intelligence."},
+  {"id":3,"question":"What is Machine Learning?","expected_answer":"Machine Learning enables systems to learn patterns from data."},
+  {"id":4,"question":"What is Deep Learning?","expected_answer":"Deep Learning uses neural networks with multiple layers."},
+  {"id":5,"question":"What is NLP?","expected_answer":"NLP enables computers to understand and process human language."},
+  {"id":6,"question":"What is an LLM?","expected_answer":"An LLM is trained on large amounts of text to understand and generate language."},
+  {"id":7,"question":"What is supervised learning?","expected_answer":"Supervised learning uses labelled training data."},
+  {"id":8,"question":"What is unsupervised learning?","expected_answer":"Unsupervised learning identifies patterns in unlabelled data."},
+  {"id":9,"question":"What is reinforcement learning?","expected_answer":"Reinforcement learning uses rewards and penalties to train an agent."},
+  {"id":10,"question":"What is a neural network?","expected_answer":"A neural network is a computational model made of interconnected processing units."},
+  {"id":11,"question":"What is training data?","expected_answer":"Training data is used to train a machine learning model."},
+  {"id":12,"question":"What is testing data?","expected_answer":"Testing data evaluates a trained model using unseen examples."},
+  {"id":13,"question":"What is overfitting?","expected_answer":"Overfitting occurs when a model learns training data too closely."},
+  {"id":14,"question":"What is underfitting?","expected_answer":"Underfitting occurs when a model fails to learn important patterns."},
+  {"id":15,"question":"What is a dataset?","expected_answer":"A dataset is a collection of related data."},
+  {"id":16,"question":"What is an AI model?","expected_answer":"An AI model is a trained computational system."},
+  {"id":17,"question":"What is tokenization?","expected_answer":"Tokenization splits text into smaller units called tokens."},
+  {"id":18,"question":"What is Generative AI?","expected_answer":"Generative AI creates new content such as text, images and code."},
+  {"id":19,"question":"What is a chatbot?","expected_answer":"A chatbot is software that communicates with users through text or speech."},
+  {"id":20,"question":"What is the difference between AI and Machine Learning?","expected_answer":"AI is the broader field, while Machine Learning is a subset of AI that learns patterns from data."}
+]
